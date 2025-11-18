@@ -1,0 +1,550 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgba(238, 238, 238, 0.919);
+}
+/* nav lap */
+
+.nav-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: rgb(35, 142, 249);
+    height: 60px;
+    color: white;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0px;
+}
+
+.nav{
+    word-spacing: 50px;
+        padding-top: 20px;
+}
+.nav a{
+    color: rgb(253, 253, 253);
+    text-decoration: none;
+    font-size: 18px;
+    outline: none;
+    border: none;
+}
+
+.nav a:hover{
+    opacity: 0.9;
+    border-bottom: 1px solid rgba(247, 42, 42, 0.815);
+    padding-bottom: 2px;
+}
+
+.n1{
+    display: none;
+}
+
+/* nav tab*/
+
+@media screen and (min-width:420px)and (max-width:768px){ 
+      
+    .nav-container{
+        display:flex;
+        justify-content: space-between;
+        position: sticky;
+    top: 0px;
+    background-color: rgb(35, 142, 249);
+    height: 60px;
+    color: white;
+    }
+
+   .nav{
+    display: none;
+   }
+
+   .n1{
+    display: inline;
+    margin-top: 20px;
+    font-size: 20px;
+   }
+
+   .n1 a{
+    text-decoration: none;
+    color: white;
+    margin-right: 20px;
+    font-size: 18px;
+   }
+
+   .nav-container h2{
+    margin-left: 20px;
+    font-size: 20px;
+   }
+
+}
+
+/* nav phone */
+
+@media screen and (min-width:0px)and (max-width:420px){ 
+      
+    .nav-container{
+        display:flex;
+        justify-content: space-between;
+        position: sticky;
+    top: 0px;
+    background-color: rgb(35, 142, 249);
+    height: 60px;
+    color: white;
+    }
+
+   .nav{
+    display: none;
+   }
+
+   .n1{
+    display: inline;
+    margin-top: 20px;
+    font-size: 20px;
+   }
+
+   .n1 a{
+    text-decoration: none;
+    color: white;
+    margin-right: 20px;
+    font-size: 15px;
+   }
+
+   .nav-container h2{
+    margin-left: 20px;
+    font-size: 16px;
+   }
+
+}
+
+/* main */
+
+.main{
+    background: linear-gradient(rgb(35, 142, 249),rgba(81, 165, 249, 0.678)),url("jawadd.jpg");
+    background-size: cover;
+    height: 600px;
+}
+
+.m1{
+    margin-left: 280px;
+    padding-top:120px ;
+    line-height: 70px;
+    height: 400px;
+    width: 500px;
+}
+
+.m1 #b1{
+    background-color: rgba(18, 76, 162, 0.962);
+    height: 50px;
+    width: 120px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+   font-size: 15px;
+   margin-top: 20px;
+}
+
+
+.m1 #b2{
+    background-color:white;
+    height: 50px;
+    width: 200px;
+    color:  rgba(0, 85, 255, 0.848);
+    border: none;
+    border-radius: 6px;
+   font-size: 15px;
+   margin-left: 10px;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.m1 button:hover{
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.m2{
+    word-spacing: 20px;
+}
+
+.m2 a{
+    text-decoration: none;
+    color: white;
+}
+
+/* main tab */
+
+@media screen and (min-width:420px)and (max-width:768px){ 
+                 
+.main{
+    background: linear-gradient(rgb(35, 142, 249),rgba(81, 165, 249, 0.678)),url("jawadd.jpg");
+    background-size: cover;
+    height: 600px;
+    }
+
+    .m1{
+    margin-left: 20px;
+    padding-top:70px ;
+    line-height: 70px;
+    height: 400px;
+    width: 500px;
+     }
+
+     .m1 #b1{
+    background-color: rgba(18, 76, 162, 0.962);
+    height: 40px;
+    width: 110px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+   font-size: 13px;
+   margin-top: 20px;
+}
+
+
+.m1 #b2{
+    background-color:white;
+    height: 40px;
+    width: 180px;
+    color:  rgba(0, 85, 255, 0.848);
+    border: none;
+    border-radius: 6px;
+   font-size: 13px;
+   margin-left: 10px;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+}
+
+/* main phone */
+
+@media screen and (min-width:0px)and (max-width:420px){ 
+      
+.main{
+    background: linear-gradient(rgb(35, 142, 249),rgba(81, 165, 249, 0.678)),url("jawad.jpg");
+    background-size: cover;
+    height: 760px;
+    }
+
+    .m1{
+    margin-left: 20px;
+    padding-top:70px ;
+    line-height: 70px;
+    height: 400px;
+    width: 500px;
+     }
+
+     .m1 #b1{
+    background-color: rgba(18, 76, 162, 0.962);
+    height: 30px;
+    width: 260px;
+    color: white;
+    border: none;
+    margin-left: 10px;
+    border-radius: 6px;
+   font-size: 16px;
+   margin-top: 20px;
+}
+
+
+.m1 #b2{
+    background-color:white;
+    height: 30px;
+    width: 260px;
+    color:  rgba(0, 85, 255, 0.848);
+    border: none;
+    border-radius: 6px;
+   font-size: 16px;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.m2{
+    word-spacing: 13px;
+}
+
+.m2 a{
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+    margin-left: 18px;
+}
+
+.m1{
+    width: 250px;
+    align-items: center;
+}
+
+}
+
+/* about */
+
+.about{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 100px;
+    flex-wrap: wrap;
+}
+
+.story{
+    height: 500px;
+    width: 400px;
+    margin-left: 50px;
+    padding-top: 50px;
+}
+
+.story button{
+    height: 40px;
+    width: 100px;
+    background-color: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+}
+
+
+.story button:hover{
+    opacity: 0.9;
+    cursor: pointer;
+    border: 2px solid red;
+}
+.story h1{
+            font-size: 50px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            padding-top: 19px;
+}
+
+.story p{
+    font-size: 15px;
+    line-height: 20px;
+    padding-top: 20px;
+    color: rgba(0, 0, 0, 0.651);
+
+}
+
+.story h3{
+    padding-top: 20px;
+    font-size: 25px;
+}
+
+
+
+/* about tab */
+
+
+@media screen and (min-width:420px)and (max-width:768px){
+    
+    .about{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+    padding-top: 100px;
+    flex-wrap: wrap;
+}
+
+
+.story{
+    height: 500px;
+    width: 300px;
+    padding-top: 50px;
+    margin-right: 40px;
+}
+
+.story button{
+    height: 35px;
+    width: 80px;
+    background-color: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+    font-size: 11px;
+}
+.img img{
+   width: 300px;
+    height: 550px;
+}
+.story h1{
+            font-size: 40px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            padding-top: 19px;
+}
+
+.story p{
+    font-size: 14px;
+    line-height: 20px;
+    padding-top: 20px;
+    color: rgba(0, 0, 0, 0.651);
+
+}
+
+.story h3{
+    padding-top: 20px;
+    font-size: 22px;
+}
+}
+
+/* aboyut phone */
+
+@media screen and (min-width:0px)and (max-width:420px){ 
+
+        .about{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    padding-top: 100px;
+    flex-wrap: wrap;
+}
+
+.img img{
+   width: 300px;
+    height: 450px;
+}
+
+.story{
+    height: 100%;
+    width: 300px;
+    padding-top: 50px;
+    margin-right: 20px;
+}
+    .story button{
+    height: 30px;
+    width: 60px;
+    background-color: white;
+    border: 2px solid blue;
+    border-radius: 10px;
+    font-size: 8px;
+}
+
+.story h1{
+            font-size: 35px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            padding-top: 19px;
+}
+
+.story p{
+    font-size: 12px;
+    line-height: 20px;
+    padding-top: 20px;
+    color: rgba(0, 0, 0, 0.651);
+
+}
+
+.story h3{
+    padding-top: 20px;
+    font-size: 20px;
+}
+}
+
+/* services */
+
+.s1{
+    width: 550px;
+    text-align: center;
+    margin: auto;
+    padding-top: 100px;
+}
+
+.s1 h2{
+    font-size: 40px;padding-top: 7px;font-weight: 300;
+}
+
+.s-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 80px;
+    flex-wrap: wrap;
+}
+
+.c1{
+    height: 300px;
+    width: 300px;
+    background-color: white;
+    padding-top: 40px;
+    padding-left: 40px;
+    border-radius: 10px;
+}
+
+/* services tab */
+
+
+@media screen and (min-width:420px)and (max-width:768px){
+    .c1{
+    height: 320px;
+    width: 200px;
+    background-color: white;
+    padding-top: 40px;
+    padding-left: 2px;
+    border-radius: 10px;
+}
+
+
+
+}
+
+/* phone services */
+
+@media screen and (min-width:0px)and (max-width:420px){ 
+
+.s-container{
+    display: flex;
+    flex-direction: column;
+    justify-content:space-evenly;
+    margin-top: 40px;
+    height: 1000px;
+    flex-wrap: wrap;
+}
+.c1{
+    height: 2x0px;
+    width: 300px;
+    background-color: white;
+    padding-left: 40px;
+    border-radius: 10px;
+}
+
+.s1{
+    text-align: center;
+    padding-top: 100px;
+    margin: auto;
+    width: 200px;
+}
+.s1 h2{
+    font-size: 15px;
+}
+
+}
+
+/* footer */
+
+.footer{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 100px;
+}
+
+.f1{
+    height: 300px;
+    width: 300px;
+    padding-left: 40px;
+}
+
+
+.f2{
+    height: 300px;
+    width: 300px;
+    line-height: 40px;
+    padding-left: 40px;
+}
+
+.f2 span{
+    
+    color: rgba(0, 0, 0, 0.697);
+}
+
+.f3{
+    height: 300px;
+    width: 300px;
+    line-height: 50px;
+    padding-left: 40px;
+}
+
